@@ -1,0 +1,4 @@
+Entropy: 1.1568
+Cross-entropy: 1.1955
+KL divergence: 0.0387
+CE - H: 0.0387
