@@ -1,0 +1,4 @@
+Sample mean: 50.19
+Sample SD: 9.79
+Bayes posterior: 0.161
+Simulated posterior: 0.1599
