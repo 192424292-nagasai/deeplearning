@@ -1,0 +1,4 @@
+GD x: 3.0 loss: 0.0
+SGD x: 3.0 loss: 0.0
+Momentum x: 3.0086 loss: 7.317e-05
+Adam x: 2.9807 loss: 0.00037421
